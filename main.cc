@@ -40,7 +40,8 @@ int main() {
     while (currPtr != nullptr) {
         currPtr->PrintItemInfo();
         // TO-DO:   Move to the next node
-    }
+    currPtr = currPtr->GetNext();
+     }
     cout << endl;
 
     // The program worked super-great!
