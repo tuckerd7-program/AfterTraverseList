@@ -6,6 +6,9 @@
 void insertAfter(Node* existingNodePtr, Node* newNodePtr) {
     // TO-DO:  Connect the new node so that it is after
     //         the existing node, without breaking the list
+Node *temp = existingNodePtr->GetNext();
+existingNodePtr->SetNext(newNodePtr);
+newNodePtr->SetNext(temp);
 }
 
 
